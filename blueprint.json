@@ -4,18 +4,51 @@
   "description": "Upload receipts, AI extracts the data, expenses land in a structured table — powered by Commander Tables and Waymaker One AI",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "expenses", "receipts", "finance", "accounting", "ocr", "ai"],
+  "tags": [
+    "react",
+    "typescript",
+    "expenses",
+    "receipts",
+    "finance",
+    "accounting",
+    "ocr",
+    "ai"
+  ],
   "is_featured": true,
   "difficulty": "intermediate",
   "estimated_time": "3-4 hours",
-  "commander_tools": ["Tables", "Docs", "Metrics"],
+  "commander_tools": [
+    "Tables",
+    "Docs",
+    "Metrics"
+  ],
   "app_type": "ex",
   "sections": [
-    { "id": "dashboard", "name": "Dashboard", "purpose": "Key metrics — total spend, pending approvals, category breakdown, budget alerts" },
-    { "id": "add-expense", "name": "Add Expense", "purpose": "Quick entry form for date, vendor, amount, category, receipt upload" },
-    { "id": "receipt-ai", "name": "Receipt Upload & AI", "purpose": "Upload receipt photo, AI extracts vendor/date/amount, user reviews before saving" },
-    { "id": "categories-budgets", "name": "Categories & Budgets", "purpose": "Manage expense categories with optional monthly budget limits and progress bars" },
-    { "id": "reports-export", "name": "Reports & Export", "purpose": "Group expenses into reports, category charts, CSV and PDF export" }
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "purpose": "Key metrics — total spend, pending approvals, category breakdown, budget alerts"
+    },
+    {
+      "id": "add-expense",
+      "name": "Add Expense",
+      "purpose": "Quick entry form for date, vendor, amount, category, receipt upload"
+    },
+    {
+      "id": "receipt-ai",
+      "name": "Receipt Upload & AI",
+      "purpose": "Upload receipt photo, AI extracts vendor/date/amount, user reviews before saving"
+    },
+    {
+      "id": "categories-budgets",
+      "name": "Categories & Budgets",
+      "purpose": "Manage expense categories with optional monthly budget limits and progress bars"
+    },
+    {
+      "id": "reports-export",
+      "name": "Reports & Export",
+      "purpose": "Group expenses into reports, category charts, CSV and PDF export"
+    }
   ],
   "design": {
     "colorPalette": "Clean — blue (#2563EB) primary, white background, green for approved, red for rejected",
@@ -26,5 +59,12 @@
   "starter_prompt": "I want to build an expense tracker using the WaymakerOS Expense Tracker blueprint. Use host_blueprint_get with blueprint_id \"expense-tracker\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Expense Tracker App Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom expense tracker with AI receipt scanning, budgets, and reports. Replaces Expensify — built on your data, in your workspace.",
-  "seo_keywords": ["expense tracker template", "expense management app builder", "receipt scanning app AI"]
+  "seo_keywords": [
+    "expense tracker template",
+    "expense management app builder",
+    "receipt scanning app AI"
+  ],
+  "topics": [
+    "finance"
+  ]
 }
